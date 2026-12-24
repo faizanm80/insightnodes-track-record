@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-24",
+  "algorithm": "sha256",
+  "fingerprint": "ac135d37038351576bde9974bc69ca5e27a54e0bdceacc5c706332e6f2b718f5",
+  "entities": 14078,
+  "relationships": 63538,
+  "evidence": 94863,
+  "byImportance": {
+    "Medium": 10117,
+    "Low": 874,
+    "High": 2525,
+    "Emerging": 221,
+    "Critical": 157,
+    "Very High": 184
+  },
+  "changes": {
+    "added": 473,
+    "evidence": 162,
+    "entity-added": 2134,
+    "entity-removed": 2
+  },
+  "method": "SHA-256 over every researched entity sorted by id: id, strategic importance, evidence count and its sorted links (target, type, importance, citation count). Registry-only entries are excluded."
+}
