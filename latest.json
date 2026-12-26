@@ -1,21 +1,25 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "algorithm": "sha256",
-  "fingerprint": "05160ce96354e56857440a5a156d5594088f9e0179cb425ffbd0f4870eb281d8",
-  "entities": 14078,
-  "relationships": 63538,
-  "evidence": 94865,
+  "fingerprint": "605517a72420237585ce9d526d56208b6922e6d1c734e553dd80ef1b502cffd4",
+  "entities": 14076,
+  "relationships": 63652,
+  "evidence": 98739,
   "byImportance": {
-    "Medium": 10117,
+    "Medium": 10116,
     "Low": 874,
-    "High": 2525,
+    "High": 2524,
     "Emerging": 221,
     "Critical": 157,
     "Very High": 184
   },
   "changes": {
-    "evidence": 3,
-    "description": 1
+    "added": 137,
+    "evidence": 89,
+    "importance": 2,
+    "description": 1,
+    "removed": 1,
+    "entity-removed": 2
   },
   "method": "SHA-256 over every researched entity sorted by id: id, strategic importance, evidence count and its sorted links (target, type, importance, citation count). Registry-only entries are excluded."
 }
